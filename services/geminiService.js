@@ -44,7 +44,7 @@ function buildPrompt(theme, subject, quantity, type, difficulty, alternatives) {
         Você é um gerador de questões para provas. Gere exatamente ${quantity} questões da matéria "${theme}", sobre o assunto "${subject}". Nível de dificuldade: ${difficulty}. Tipo de questão solicitado: ${tipoNormalizado}. Cada questão de múltipla escolha deve conter exatamente ${alternatives} alternativas. Responda APENAS com um JSON válido no formato:
         { "questions": [ { "id":"1", "text":"enunciado da questão (sem alternativas)", "type":"mc|descriptive", "options":["op1","op2"], "correctIndex":0, "explanation":"..." }, ... ] }
 
-        ⚠️ IMPORTANTE: No campo 'text' coloque apenas o enunciado da questão, sem incluir alternativas.
+        IMPORTANTE: No campo 'text' coloque apenas o enunciado da questão, sem incluir alternativas.
         As alternativas devem ir SOMENTE no campo 'options'.
         Para questões descritivas, deixe 'options' e 'correctIndex' como null ou omitidos.
         Não inclua nenhum comentário ou texto fora do JSON.

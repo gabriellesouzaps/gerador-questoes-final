@@ -249,7 +249,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
             let questions = data.questions || data.data || data;
 
-            // 🔥 GARANTE QUE É ARRAY
             if (!Array.isArray(questions)) {
                 questions = Object.values(questions || {});
 }
