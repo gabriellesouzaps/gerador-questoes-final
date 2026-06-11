@@ -67,7 +67,7 @@ function exportPDF() {
         pdf.text(qLines, margin, y);
         y += qLines.length * lineHeight + spacing;
 
-        // 🔥 MÚLTIPLA ESCOLHA
+        // MÚLTIPLA ESCOLHA
         if (type.includes("múltipla") || type.includes("mista")) {
 
             const options = q.querySelectorAll(".flex.items-center");
@@ -90,10 +90,10 @@ function exportPDF() {
                 y += lines.length * lineHeight;
             });
 
-            y += spacing; // espaço ENTRE questões (controlado aqui)
+            y += spacing; 
         }
 
-        // 🔥 DESCRITIVA
+        // DESCRITIVA
         if (type.includes("descritiva") || type.includes("mista")) {
 
             if (y + 20 > 280) {
@@ -103,8 +103,6 @@ function exportPDF() {
 
             y += 8;
         }
-
-        // 🔥 ESPAÇO FINAL DA QUESTÃO (ÚNICO CONTROLADOR)
         y += spacing;
     });
 
@@ -256,8 +254,6 @@ document.addEventListener("DOMContentLoaded", function () {
             console.log("Questions:", questions);
 
             renderQuestions(questions);
-
-            // 🔥 MOSTRAR BOTÕES DE EXPORTAÇÃO
             document.getElementById("exportButtons").classList.remove("hidden");
 
 
